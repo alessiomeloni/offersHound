@@ -1,0 +1,39 @@
+{
+    "popularizer": [
+        {
+            "DEBUG": "False",
+            "telegramBotToken": "YOUR_KEY",
+            "adminAuthorizedId": "123456789",
+            "delay": "1800",
+            "startTime": "7.00",
+            "stopTime": "22.00",
+            "channel": "@offertenonstop",
+            "debugChannel": "@popubetatestchannel",
+            "amazonLinks": [
+              "https://amzn.to/2Rwt4iZ", "https://amzn.to/2RxbE5I",
+              "https://amzn.to/2RwIrI4", "https://amzn.to/2RvKzzW", "https://amzn.to/2NbHhDw",
+              "https://amzn.to/2xhbbeB", "https://amzn.to/2XtjW48", "https://amzn.to/2X0FpSA",
+              "https://amzn.to/2JgF191", "https://amzn.to/2ZGV06y", "https://amzn.to/2RyFozl",
+              "https://amzn.to/2xcH9ZM", "https://amzn.to/2WZxGUS", "https://amzn.to/2RwqMAp",
+              "https://amzn.to/2Ru9dkw", "https://amzn.to/2ZGzhf1", "https://amzn.to/2x5bkSs",
+              "https://amzn.to/2N6fbJH"
+            ],
+            "gearbestLinks": [
+              "https://it.gearbest.com/telefonia-mobile-c_11992/",
+              "https://it.gearbest.com/caricabatterie-portatile-c_12008/", "https://it.gearbest.com/computer-ufficio-c_11257/",
+              "https://it.gearbest.com/migliori-per-la-casa-c_12245/","https://it.gearbest.com/tastiere-c_11907/",
+              "https://it.gearbest.com/ultrabooks-c_13299/","https://it.gearbest.com/cellulari-e-smartphone-c_11293/"
+            ],
+            "RSSebayLinks":[
+              "https://ebay.to/30wUYim","https://ebay.to/322wcrQ"
+            ],
+            "acceptedDiscount": "20",
+            "twitterAPIkey": "YOUR_KEY",
+            "twitterAPIsecretkey": "YOUR_KEY",
+            "twitterAccessToken": "YOUR_KEY",
+            "twitterAccesstokensecret": "YOUR_SECRET",
+            "igUsername": "offertenonstop",
+            "igPassword": "YOUR_SECRET"
+        }
+    ]
+}

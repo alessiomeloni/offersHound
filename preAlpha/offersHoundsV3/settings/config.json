@@ -1,0 +1,63 @@
+{
+    "popularizer": [
+        {
+            "DEBUG": "False",
+            "telegramBotToken": "YOUR_KEY",
+            "adminAuthorizedId": "123456789",
+            "delay": 1800,
+            "startTime": 7.0,
+            "stopTime": 22.0,
+            "channel": "@offertenonstop",
+            "debugChannel": "@betatestarea",
+            "keyword": [
+                "Xiaomi",
+                " Samsung",
+                " scheda video",
+                " ssd",
+                " hdd",
+                " psu",
+                " case",
+                " ram",
+                " cpu",
+                " scheda madre",
+                " dissipatore",
+                " periferiche",
+                " tastiera",
+                " mouse",
+                " monitor",
+                " auricolari",
+                " offerte",
+                " cuffie",
+                " console",
+                " videogiochi",
+                " Power bank",
+                " design",
+                " gaming",
+                " tecnologia",
+                " gadget",
+                " Amazon",
+                " Apple",
+                " Asus"
+            ],
+            "gearbestLinks": [
+                "https://it.gearbest.com/telefonia-mobile-c_11992/",
+                "https://it.gearbest.com/cellulari-e-smartphone-c_11293/",
+                "https://it.gearbest.com/caricabatterie-portatile-c_12008/",
+                "https://it.gearbest.com/computer-ufficio-c_11257/",
+                "https://it.gearbest.com/migliori-per-la-casa-c_12245/",
+                "https://it.gearbest.com/tastiere-c_11907/",
+                "https://it.gearbest.com/ultrabooks-c_13299/"
+            ],
+            "RSSebayLinks": [
+                "https://ebay.to/2kT39Gr"
+            ],
+            "acceptedDiscount": 20.0,
+            "twitterAPIkey": "YOUR_KEY",
+            "twitterAPIsecretkey": "YOUR_KEY",
+            "twitterAccessToken": "YOUR_KEY",
+            "twitterAccesstokensecret": "YOUR_SECRET",
+            "igUsername": "offertenonstop",
+            "igPassword": "YOUR_SECRET"
+        }
+    ]
+}

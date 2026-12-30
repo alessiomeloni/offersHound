@@ -1,0 +1,12 @@
+emoji
+tweepy
+asyncio
+logging
+datetime
+instapy-cli
+aiogram
+requests
+tinydb
+scrapy
+user_agent
+bitly_api

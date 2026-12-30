@@ -1,0 +1,42 @@
+{
+    "popularizer": [
+        {
+            "DEBUG": "False",
+            "telegramBotToken": "YOUR_KEY",
+            "adminAuthorizedId": "123456789",
+            "delay": "1800",
+            "startTime": "7.00",
+            "stopTime": "22.00",
+            "channel": "@offertenonstop",
+            "debugChannel": "@popubetatestchannel",
+            "amazonLinks": [
+              "https://amzn.to/2NRrys4", "https://amzn.to/2Rwt4iZ", "https://amzn.to/2RxbE5I",
+              "https://amzn.to/2PLfL0S", "https://amzn.to/2LtFGVC", "https://amzn.to/2HJlcXR",
+              "https://amzn.to/2Ll74WX", "https://amzn.to/2ZPvOL4", "https://amzn.to/2zT8oK4",
+              "https://amzn.to/2ZSQKRc", "https://amzn.to/2WZxGUS", "https://amzn.to/2Lpucnk",
+              "https://amzn.to/2RwIrI4", "https://amzn.to/2RvKzzW", "https://amzn.to/2NbHhDw",
+              "https://amzn.to/2xhbbeB", "https://amzn.to/2XtjW48", "https://amzn.to/2X0FpSA",
+              "https://amzn.to/2JgF191", "https://amzn.to/2ZGV06y", "https://amzn.to/2RyFozl",
+              "https://amzn.to/2RwqMAp", "https://amzn.to/2Ru9dkw", "https://amzn.to/2ZGzhf1",
+              "https://amzn.to/2x5bkSs", "https://amzn.to/32KKM6E", "https://amzn.to/2Qf9ACJ",
+              "https://amzn.to/31sU6vQ", "https://amzn.to/2Ar84SW", "https://amzn.to/2Nmni4b"
+            ],
+            "gearbestLinks": [
+              "https://it.gearbest.com/telefonia-mobile-c_11992/", "https://it.gearbest.com/cellulari-e-smartphone-c_11293/",
+              "https://it.gearbest.com/caricabatterie-portatile-c_12008/", "https://it.gearbest.com/computer-ufficio-c_11257/",
+              "https://it.gearbest.com/migliori-per-la-casa-c_12245/", "https://it.gearbest.com/tastiere-c_11907/",
+              "https://it.gearbest.com/ultrabooks-c_13299/"
+            ],
+            "RSSebayLinks":[
+              "https://ebay.to/2kT39Gr"
+            ],
+            "acceptedDiscount": "20",
+            "twitterAPIkey": "YOUR_KEY",
+            "twitterAPIsecretkey": "YOUR_KEY",
+            "twitterAccessToken": "YOUR_KEY",
+            "twitterAccesstokensecret": "YOUR_SECRET",
+            "igUsername": "offertenonstop",
+            "igPassword": "YOUR_SECRET"
+        }
+    ]
+}

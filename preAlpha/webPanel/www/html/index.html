@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr" class="h-100">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>OffersHunters</title>
+    <link rel="icon" type="image/png" href="img/img.png">
+    <!-- CSS !-->
+    <script src="https://kit.fontawesome.com/a5ade50c32.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
+    <!-- My CSS !-->
+    <link rel="stylesheet" type="text/css" href="css/main.css">
+  </head>
+  <body class="mdc-typography">
+
+    <div id="turnBackButton"></div>
+
+    <div class="outer">
+      <div id="main">
+        <!-- SearchBar !-->
+        <form id="searchForm" name="searchForm" onsubmit="return engine()" method="Get">
+          <input id="searchForm_Input" name="keyword" type="search" placeholder="Cosa stai cercando?" autocomplete="off">
+          <i class="fa fa-search"></i>
+        </form>
+      </div>
+
+      <!-- Results Space !-->
+      <div id="results">
+
+      </div>
+    </div>
+
+    <!-- JavaScript Libs !-->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <!-- My JavaScript !-->
+    <script>
+      function engine(){
+        console.log("engine()");
+        var keyword=document.searchForm.keyword.value;
+        console.log(keyword);
+        $.get("http://192.168.1.8/cgi-bin/engine.py?keyword="+keyword, function(result) {
+            searchForm.style.top="55px";
+            $('input').blur();
+            //$("#results").html(result);
+        });
+        return false;
+      }
+
+      if(window.history.replaceState){
+        window.history.replaceState(null, null, window.location.href);
+      }
+
+      var btn = $('#turnBackButton');
+
+      $(window).scroll(function() {
+        if ($(window).scrollTop() > 300) {
+          btn.addClass('show');
+        } else {
+          btn.removeClass('show');
+        }
+      });
+
+      btn.on('click', function(e) {
+        e.preventDefault();
+        $('html, body').animate({scrollTop:0}, '300');
+      });
+    </script>
+  </body>
+</html>

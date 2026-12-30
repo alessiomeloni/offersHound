@@ -1,0 +1,6 @@
+pyshorteners
+telepot
+requests
+bottlenose
+emoji
+beautifulsoup4

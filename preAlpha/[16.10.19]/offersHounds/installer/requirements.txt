@@ -1,0 +1,11 @@
+emoji
+tweepy
+instapy-cli
+aiogram
+requests
+tinydb
+scrapy
+user_agent
+pyshorteners
+git+git://github.com/jimmy927/bitly-api-python
+currencyconverter

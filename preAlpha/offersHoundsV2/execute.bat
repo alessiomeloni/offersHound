@@ -1,0 +1,1 @@
+start C:\Users\Alessio\Desktop\[16.10.19]\offersHounds\venv\Scripts\Activate.bat

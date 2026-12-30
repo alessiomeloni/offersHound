@@ -1,0 +1,13 @@
+bottlenose
+requests
+emoji
+telepot
+pyshorteners
+urllib3
+arrow
+beautifulsoup4
+pickle5
+configparser
+pyshorteners
+html5lib
+unidecode

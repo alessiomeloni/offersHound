@@ -1,0 +1,358 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/** external **/
+@import url('https://fonts.googleapis.com/css?family=Roboto&display=swap');
+
+body {
+  background-color: #121212;
+  font-family: 'Roboto', sans-serif;
+}
+
+/**
+ * ----------------------------------------
+ * animation scale-up-ver-top
+ * ----------------------------------------
+ */
+.scale-up-ver-top {
+	-webkit-animation: scale-up-ver-top 0.4s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
+	        animation: scale-up-ver-top 0.4s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
+}
+
+
+@-webkit-keyframes scale-up-ver-top {
+ 0% {
+   -webkit-transform: scaleY(0.4);
+           transform: scaleY(0.4);
+   -webkit-transform-origin: 100% 0%;
+           transform-origin: 100% 0%;
+ }
+ 100% {
+   -webkit-transform: scaleY(1);
+           transform: scaleY(1);
+   -webkit-transform-origin: 100% 0%;
+           transform-origin: 100% 0%;
+ }
+}
+@keyframes scale-up-ver-top {
+ 0% {
+   -webkit-transform: scaleY(0.4);
+           transform: scaleY(0.4);
+   -webkit-transform-origin: 100% 0%;
+           transform-origin: 100% 0%;
+ }
+ 100% {
+   -webkit-transform: scaleY(1);
+           transform: scaleY(1);
+   -webkit-transform-origin: 100% 0%;
+           transform-origin: 100% 0%;
+ }
+}
+
+/**
+ * ----------------------------------------
+ * SearchBar Form
+ * ----------------------------------------
+ */
+#searchForm{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    transition: all 1s;
+    width: 50px;
+    height: 50px;
+    background: white;
+    box-sizing: border-box;
+    border-radius: 25px;
+    border: 4px solid white;
+    padding: 5px;
+}
+
+#searchForm_Input{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;;
+    height: 42.5px;
+    line-height: 30px;
+    outline: 0;
+    border: 0;
+    display: none;
+    font-size: 1em;
+    border-radius: 20px;
+    padding: 0 20px;
+}
+
+.fa{
+    box-sizing: border-box;
+    padding: 10px;
+    width: 42.5px;
+    height: 42.5px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    border-radius: 50%;
+    color: #07051a;
+    text-align: center;
+    font-size: 1.2em;
+    transition: all 1s;
+}
+
+#searchForm:hover{
+    width: 22em;
+    cursor: pointer;
+}
+
+#searchForm:hover input{
+    display: block;
+}
+
+#searchForm:hover .fa{
+    background: #121212;
+    color: white;
+}
+
+/**
+ * ----------------------------------------
+ * Main Page
+ * ----------------------------------------
+ */
+#outer{
+  display: flex;
+  flex-flow: column;
+  height: 100%;
+}
+
+#main{
+  height: 100px;
+}
+
+/**
+ * ----------------------------------------
+ * Error
+ * ----------------------------------------
+ */
+ #Error{
+   text-align: center;
+   margin: auto;
+   border-radius: 2px;
+   background-color: #b71c1c;
+   box-shadow: 2px 2px 5px #121212;
+   width: 60%;
+   height: auto;
+ }
+
+/**
+ * ----------------------------------------
+ * offerDescription
+ * ----------------------------------------
+ */
+#offerDescription{
+  border-radius: 10px;
+  background-color: #1b1b1b;
+  box-shadow: 2px 2px 5px #121212;
+  width: 35%;
+  height: auto;
+}
+
+/**
+ * ----------------------------------------
+ * Button: Back to top
+ * ----------------------------------------
+ */
+#turnBackButton {
+  display: inline-block;
+  background-color: #121212;
+  width: 50px;
+  height: 50px;
+  text-align: center;
+  border-radius: 50px;
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  transition: background-color .3s,
+    opacity .5s, visibility .5s;
+  opacity: 0;
+  visibility: hidden;
+  z-index: 1000;
+}
+#turnBackButton::after {
+  content: "\f077";
+  font-family: FontAwesome;
+  font-weight: normal;
+  font-style: normal;
+  font-size: 2em;
+  line-height: 50px;
+  color: #fff;
+}
+#turnBackButton:hover {
+  cursor: pointer;
+  box-shadow: 2px 2px 5px #121212;
+  background-color: #424242;
+}
+#turnBackButton:active {
+  background-color: #555;
+}
+#turnBackButton.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+/**
+ * ----------------------------------------
+ * RESPONSIVE SHIT
+ * ----------------------------------------
+ */
+/* Mobile Styles */
+@media only screen and (max-width: 400px) {
+  #results{
+    max-width: 60em;
+    border-radius: 10px;
+    box-sizing: border-box;
+    font-size:16px;
+    flex-grow : 1;
+  }
+
+  #Linkbutton{
+    box-shadow: 2px 2px 5px #121212;
+    border-radius: 10px;
+    background-color: #121212;
+    border: none;
+    color: white;
+    width: 100%;
+    margin-top: 6.4px;
+    padding-top: 2%;
+    padding-bottom: 2%;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;;
+    cursor: pointer;
+  }
+
+  #deal{
+    box-shadow: 2px 2px 5px #121212;
+    text-shadow: 1px 1px 3px #121212;
+    margin: auto;
+    padding: 0.4em;
+    background-color: #424242;
+    color: #ffffff;
+    font-size:16px;
+    width: 90%;
+    height: auto;
+    margin-bottom: 0.5em;
+    border-radius: 10px;
+  }
+
+  #dealImage{
+    box-shadow: 2px 2px 5px #121212;
+    float: left;
+    width: 50%;
+    margin-right: 10px;
+    border-radius: 10px;
+  }
+}
+
+/* Tablet Styles */
+@media only screen and (min-width: 401px) and (max-width: 960px) {
+  #results{
+    max-width: 60em;
+    border-radius: 10px;
+    box-sizing: border-box;
+    font-size:16px;
+    flex-grow : 1;
+  }
+
+  #Linkbutton{
+    box-shadow: 2px 2px 5px #121212;
+    border-radius: 10px;
+    background-color: #121212;
+    border: none;
+    color: white;
+    width: 100%;
+    margin-top: 6.4px;
+    padding-top: 2%;
+    padding-bottom: 2%;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;;
+    cursor: pointer;
+  }
+
+  #deal{
+    box-shadow: 2px 2px 5px #121212;
+    text-shadow: 1px 1px 3px #121212;
+    margin: auto;
+    padding: 0.4em;
+    background-color: #424242;
+    color: #ffffff;
+    font-size:16px;
+    width: 90%;
+    height: auto;
+    margin-bottom: 0.5em;
+    border-radius: 10px;
+  }
+
+  #dealImage{
+    box-shadow: 2px 2px 5px #121212;
+    float: left;
+    width: 50%;
+    margin-right: 10px;
+    border-radius: 10px;
+  }
+}
+
+/* Desktop Styles */
+@media only screen and (min-width: 961px) {
+  #results{
+    margin: auto;
+    max-width: 105em;
+    border-radius: 10px;
+    box-sizing: border-box;
+    flex-grow : 1;
+  }
+
+  #Linkbutton{
+    box-shadow: 2px 2px 5px #121212;
+    border-radius: 10px;
+    background-color: #121212;
+    border: none;
+    color: white;
+    width: 100%;
+    margin-top: 6.4px;
+    padding-top: 1%;
+    padding-bottom: 1%;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;;
+    cursor: pointer;
+  }
+
+  #deal{
+    box-shadow: 2px 2px 5px #121212;
+    text-shadow: 1px 1px 3px #121212;
+    margin: auto;
+    padding: 0.4em;
+    background-color: #424242;
+    color: #ffffff;
+    font-size: 18px;
+    width: 100%;
+    height: auto;
+    margin-bottom: 0.5em;
+    border-radius: 10px;
+  }
+
+  #dealImage{
+    box-shadow: 2px 2px 5px #121212;
+    float: left;
+    width: 10%;
+    margin-right: 10px;
+    border-radius: 10px;
+  }
+}

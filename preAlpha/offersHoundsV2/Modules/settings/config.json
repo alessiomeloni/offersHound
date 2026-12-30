@@ -1,0 +1,22 @@
+{
+    "amazonHound": [
+        {
+            "DEBUG": "True",
+            "affiliateTag": "offertenonstop-21",
+            "bitlyToken": "YOUR_SECRET"
+        }
+    ],
+    "gearbestHound": [
+        {
+            "DEBUG": "True",
+            "affiliateLinkID": "41748622",
+            "bitlyToken": "YOUR_SECRET"
+        }
+    ],
+    "ebayHound": [
+        {
+            "DEBUG": "True",
+            "bitlyToken": "YOUR_SECRET"
+        }
+    ]
+}
