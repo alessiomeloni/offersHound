@@ -23,7 +23,7 @@ logging.basicConfig(format=FORMAT, level=logging.INFO)
 ######## Logging Config ########
 
 ######## Locale Config ########
-locale.setlocale(locale.LC_TIME, "it_IT.utf8")
+locale.setlocale(locale.LC_TIME, "it_IT.UTF-8")
 ######## Locale Config ########
 
 class emoji:
